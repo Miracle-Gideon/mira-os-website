@@ -1,0 +1,19 @@
+name: Documentation Improvement
+description: Suggest a clarification, fix a typo, or flag an inaccurate technical statement in Mira-OS docs.
+title: "[Docs]: "
+labels: ["documentation"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: Document path
+      placeholder: e.g., docs/faq.md
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
+      description: Explain what should be clarified, corrected, or expanded.
+    validations:
+      required: true

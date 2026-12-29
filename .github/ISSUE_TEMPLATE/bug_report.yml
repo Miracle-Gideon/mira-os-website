@@ -1,0 +1,31 @@
+name: Website Bug Report
+description: Report a layout issue, broken link, or accessibility problem on the Mira-OS website.
+title: "[Website]: "
+labels: ["website", "bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This template is for issues with the **public Mira-OS website and documentation repository**.
+        Please do not post private information, credentials, or sensitive security reports here (see `SECURITY.md`).
+  - type: input
+    id: page
+    attributes:
+      label: Affected page or file
+      placeholder: e.g., README.md or docs/architecture.md
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly and what you expected to see.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Device / browser (if applicable)
+      placeholder: e.g., Android Chrome, Desktop Firefox
+    validations:
+      required: false

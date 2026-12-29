@@ -1,0 +1,26 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Build and dependency directories (if a static generator is added later)
+node_modules/
+dist/
+build/
+.cache/
+.astro/
+_site/
+
+# Unreviewed / raw media staging (keep EXIF-laden originals out of git)
+raw-assets/
+*.tmp

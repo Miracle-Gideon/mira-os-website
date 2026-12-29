@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Mira-OS Conceptual Desktop Interface Mockup">
+  <title>Mira-OS Conceptual Interface Preview</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace; }
+    </style>
+    <pattern id="ugrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#15181E" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Obsidian canvas -->
+  <rect width="1280" height="720" fill="#0B0C0E"/>
+  <rect width="1280" height="720" fill="url(#ugrid)" opacity="0.65"/>
+
+  <!-- Top bar -->
+  <rect x="0" y="0" width="1280" height="44" fill="#101216"/>
+  <line x1="0" y1="44" x2="1280" y2="44" stroke="#242932" stroke-width="1"/>
+
+  <!-- Mini Mira emblem -->
+  <g transform="translate(22, 11) scale(0.043)">
+    <polygon points="108,340 108,144 156,118 156,314" fill="#9CA4B0"/>
+    <polygon points="356,314 356,118 404,144 404,340" fill="#4C5460"/>
+    <polygon points="356,118 256,226 256,294 356,186" fill="#9CA4B0"/>
+    <polygon points="156,118 256,226 256,294 156,186" fill="#ECEEF2"/>
+  </g>
+  <text x="48" y="27" class="mono" font-size="12" font-weight="600" fill="#ECEEF2" letter-spacing="1.6">MIRA-OS</text>
+  <rect x="130" y="13" width="124" height="19" rx="9.5" fill="#191D24" stroke="#363D49" stroke-width="1"/>
+  <text x="192" y="26" text-anchor="middle" class="mono" font-size="9" fill="#B8BEC8" letter-spacing="0.8">CONCEPT PREVIEW</text>
+
+  <!-- Center workspace switcher -->
+  <g transform="translate(566, 11)">
+    <rect x="0" y="0" width="44" height="22" rx="5" fill="#232831" stroke="#535C6B" stroke-width="1"/>
+    <text x="22" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#ECEEF2">01</text>
+    <rect x="52" y="0" width="44" height="22" rx="5" fill="none" stroke="#282D37" stroke-width="1"/>
+    <text x="74" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#7D8593">02</text>
+    <rect x="104" y="0" width="44" height="22" rx="5" fill="none" stroke="#282D37" stroke-width="1"/>
+    <text x="126" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#7D8593">03</text>
+  </g>
+
+  <!-- Right top indicators -->
+  <rect x="1076" y="13" width="76" height="19" rx="4" fill="#15181E" stroke="#2E3440" stroke-width="1"/>
+  <text x="1114" y="26" text-anchor="middle" class="mono" font-size="9" fill="#9AA2AF" letter-spacing="0.7">NON-ROOT</text>
+  <!-- minimal battery outline -->
+  <rect x="1168" y="17" width="20" height="11" rx="2" fill="none" stroke="#8C95A3" stroke-width="1.2"/>
+  <rect x="1171" y="20" width="12" height="5" rx="1" fill="#C7CCD4"/>
+  <rect x="1189" y="20" width="2" height="5" fill="#8C95A3"/>
+  <text x="1206" y="27" class="mono" font-size="11.5" fill="#CFD4DC">14:00</text>
+
+  <!-- ==================== LEFT WINDOW: TERMINAL ==================== -->
+  <rect x="44" y="82" width="690" height="516" rx="10" fill="#111419" stroke="#363D49" stroke-width="1.2"/>
+  <!-- Titlebar -->
+  <path d="M 44 92 Q 44 82 54 82 L 724 82 Q 734 82 734 92 L 734 120 L 44 120 Z" fill="#171B21"/>
+  <line x1="44" y1="120" x2="734" y2="120" stroke="#262B34" stroke-width="1"/>
+  <circle cx="68" cy="101" r="4.5" fill="#3B424F"/>
+  <circle cx="84" cy="101" r="4.5" fill="#3B424F"/>
+  <circle cx="100" cy="101" r="4.5" fill="#5A6373"/>
+  <text x="122" y="105" class="mono" font-size="11.5" fill="#C7CCD4">terminal  ·  proot userspace (concept)</text>
+
+  <!-- Terminal body -->
+  <g class="mono" font-size="13.5">
+    <text x="72" y="160" fill="#ECEEF2">mira@userspace:~$ <tspan fill="#B8BEC8">mira env --summary</tspan></text>
+    <text x="88" y="190" fill="#7E8694">environment<tspan x="224" fill="#CFD4DC">Linux-inspired workspace</tspan></text>
+    <text x="88" y="216" fill="#7E8694">host platform<tspan x="224" fill="#CFD4DC">Android (unchanged kernel)</tspan></text>
+    <text x="88" y="242" fill="#7E8694">userspace<tspan x="224" fill="#CFD4DC">PRoot · Debian target (planned)</tspan></text>
+    <text x="88" y="268" fill="#7E8694">privileges<tspan x="224" fill="#CFD4DC">Non-root · permission-gated API</tspan></text>
+    <text x="88" y="294" fill="#7E8694">auth gate<tspan x="224" fill="#CFD4DC">Biometric / device lock</tspan></text>
+    <text x="88" y="320" fill="#7E8694">status<tspan x="224" fill="#ECEEF2">Under active development</tspan></text>
+
+    <text x="72" y="366" fill="#ECEEF2">mira@userspace:~$ <tspan fill="#B8BEC8">ls -la ~/workspace</tspan></text>
+    <text x="88" y="396" fill="#8B93A0">drwxr-xr-x<tspan x="200" fill="#ECEEF2">notes/</tspan></text>
+    <text x="88" y="422" fill="#8B93A0">drwxr-xr-x<tspan x="200" fill="#ECEEF2">projects/</tspan></text>
+    <text x="88" y="448" fill="#8B93A0">drwxr-xr-x<tspan x="200" fill="#ECEEF2">scripts/</tspan></text>
+    <text x="88" y="474" fill="#8B93A0">-rw-r--r--<tspan x="200" fill="#B8BEC8">README.md</tspan></text>
+
+    <text x="72" y="520" fill="#ECEEF2">mira@userspace:~$</text>
+    <rect x="218" y="506" width="9" height="17" fill="#C7CCD4"/>
+  </g>
+
+  <!-- Subtle note inside terminal bottom -->
+  <line x1="72" y1="556" x2="706" y2="556" stroke="#1E222A" stroke-width="1"/>
+  <text x="72" y="578" class="mono" font-size="10" fill="#68707D">Illustrative output only · does not represent a live shell session</text>
+
+  <!-- ==================== TOP RIGHT WINDOW: FILES ==================== -->
+  <rect x="758" y="82" width="478" height="292" rx="10" fill="#111419" stroke="#363D49" stroke-width="1.2"/>
+  <path d="M 758 92 Q 758 82 768 82 L 1226 82 Q 1236 82 1236 92 L 1236 120 L 758 120 Z" fill="#171B21"/>
+  <line x1="758" y1="120" x2="1236" y2="120" stroke="#262B34" stroke-width="1"/>
+  <circle cx="782" cy="101" r="4.5" fill="#3B424F"/>
+  <circle cx="798" cy="101" r="4.5" fill="#3B424F"/>
+  <circle cx="814" cy="101" r="4.5" fill="#5A6373"/>
+  <text x="836" y="105" class="mono" font-size="11.5" fill="#C7CCD4">files  ·  ~/workspace</text>
+
+  <!-- Sidebar -->
+  <line x1="896" y1="120" x2="896" y2="374" stroke="#22262F" stroke-width="1"/>
+  <g class="sans" font-size="12">
+    <text x="780" y="156" fill="#8B93A0">Home</text>
+    <rect x="770" y="170" width="114" height="28" rx="5" fill="#1E222B"/>
+    <text x="780" y="188" fill="#ECEEF2" font-weight="500">Workspace</text>
+    <text x="780" y="220" fill="#8B93A0">Projects</text>
+    <text x="780" y="250" fill="#8B93A0">Notes</text>
+    <text x="780" y="280" fill="#8B93A0">Tools</text>
+  </g>
+
+  <!-- File rows -->
+  <g class="sans" font-size="12.5">
+    <!-- Folder icon helper repeated cleanly -->
+    <path d="M 920 144 h 6 l 2 3 h 8 v 10 h -16 z" fill="#8E96A4"/>
+    <text x="946" y="155" fill="#ECEEF2">projects/</text>
+    <line x1="920" y1="169" x2="1212" y2="169" stroke="#1E2229" stroke-width="1"/>
+
+    <path d="M 920 183 h 6 l 2 3 h 8 v 10 h -16 z" fill="#8E96A4"/>
+    <text x="946" y="194" fill="#ECEEF2">scripts/</text>
+    <line x1="920" y1="208" x2="1212" y2="208" stroke="#1E2229" stroke-width="1"/>
+
+    <path d="M 920 222 h 6 l 2 3 h 8 v 10 h -16 z" fill="#8E96A4"/>
+    <text x="946" y="233" fill="#ECEEF2">notes/</text>
+    <line x1="920" y1="247" x2="1212" y2="247" stroke="#1E2229" stroke-width="1"/>
+
+    <path d="M 920 261 h 6 l 2 3 h 8 v 10 h -16 z" fill="#8E96A4"/>
+    <text x="946" y="272" fill="#ECEEF2">configs/</text>
+    <line x1="920" y1="286" x2="1212" y2="286" stroke="#1E2229" stroke-width="1"/>
+
+    <rect x="922" y="299" width="12" height="14" rx="1.5" fill="none" stroke="#9AA2AF" stroke-width="1.2"/>
+    <text x="946" y="311" fill="#CFD4DC">README.md</text>
+    <line x1="920" y1="325" x2="1212" y2="325" stroke="#1E2229" stroke-width="1"/>
+
+    <rect x="922" y="338" width="12" height="14" rx="1.5" fill="none" stroke="#767E8C" stroke-width="1.2"/>
+    <text x="946" y="350" fill="#B8BEC8">todo.txt</text>
+  </g>
+
+  <!-- ==================== BOTTOM RIGHT WINDOW: ENVIRONMENT ==================== -->
+  <rect x="758" y="396" width="478" height="202" rx="10" fill="#111419" stroke="#363D49" stroke-width="1.2"/>
+  <path d="M 758 406 Q 758 396 768 396 L 1226 396 Q 1236 396 1236 406 L 1236 434 L 758 434 Z" fill="#171B21"/>
+  <line x1="758" y1="434" x2="1236" y2="434" stroke="#262B34" stroke-width="1"/>
+  <circle cx="782" cy="415" r="4.5" fill="#3B424F"/>
+  <circle cx="798" cy="415" r="4.5" fill="#3B424F"/>
+  <circle cx="814" cy="415" r="4.5" fill="#5A6373"/>
+  <text x="836" y="419" class="mono" font-size="11.5" fill="#C7CCD4">environment  ·  concept summary</text>
+
+  <g class="mono" font-size="11.5">
+    <text x="784" y="466" fill="#7E8694">SHELL MODEL</text>
+    <text x="1210" y="466" text-anchor="end" fill="#ECEEF2">Desktop-oriented UI</text>
+    <line x1="784" y1="479" x2="1210" y2="479" stroke="#1E222A" stroke-width="1"/>
+
+    <text x="784" y="502" fill="#7E8694">USERSPACE</text>
+    <text x="1210" y="502" text-anchor="end" fill="#ECEEF2">PRoot · Debian target</text>
+    <line x1="784" y1="515" x2="1210" y2="515" stroke="#1E222A" stroke-width="1"/>
+
+    <text x="784" y="538" fill="#7E8694">SECURITY</text>
+    <text x="1210" y="538" text-anchor="end" fill="#ECEEF2">Auth gate · non-root default</text>
+    <line x1="784" y1="551" x2="1210" y2="551" stroke="#1E222A" stroke-width="1"/>
+
+    <text x="784" y="574" fill="#7E8694">STATUS</text>
+    <text x="1210" y="574" text-anchor="end" fill="#B8BEC8">Under development</text>
+  </g>
+
+  <!-- ==================== BOTTOM DOCK ==================== -->
+  <rect x="466" y="628" width="348" height="52" rx="14" fill="#13161C" stroke="#303642" stroke-width="1.2"/>
+  <!-- 6 clean monochrome dock icons -->
+  <g transform="translate(494, 640)">
+    <!-- terminal icon (active) -->
+    <rect x="0" y="0" width="22" height="22" rx="5" fill="#232831" stroke="#7A8392" stroke-width="1"/>
+    <path d="M 6 8 l 4 3 l -4 3 M 12 14 h 4" fill="none" stroke="#ECEEF2" stroke-width="1.4" stroke-linecap="round"/>
+    <!-- files -->
+    <path d="M 52 5 h 6 l 2 3 h 10 v 10 h -18 z" fill="none" stroke="#9AA2AF" stroke-width="1.3"/>
+    <!-- window / apps -->
+    <rect x="104" y="3" width="16" height="16" rx="2" fill="none" stroke="#9AA2AF" stroke-width="1.3"/>
+    <line x1="104" y1="8" x2="120" y2="8" stroke="#9AA2AF" stroke-width="1.2"/>
+    <!-- packages cube -->
+    <polygon points="164,3 173,7.5 173,15.5 164,20 155,15.5 155,7.5" fill="none" stroke="#9AA2AF" stroke-width="1.3"/>
+    <!-- workspaces grid -->
+    <rect x="206" y="3" width="7" height="7" rx="1" fill="none" stroke="#9AA2AF" stroke-width="1.3"/>
+    <rect x="216" y="3" width="7" height="7" rx="1" fill="none" stroke="#9AA2AF" stroke-width="1.3"/>
+    <rect x="206" y="13" width="7" height="7" rx="1" fill="none" stroke="#9AA2AF" stroke-width="1.3"/>
+    <rect x="216" y="13" width="7" height="7" rx="1" fill="none" stroke="#9AA2AF" stroke-width="1.3"/>
+    <!-- settings sliders -->
+    <line x1="258" y1="7" x2="278" y2="7" stroke="#9AA2AF" stroke-width="1.3"/>
+    <circle cx="264" cy="7" r="2.2" fill="#13161C" stroke="#9AA2AF" stroke-width="1.3"/>
+    <line x1="258" y1="15" x2="278" y2="15" stroke="#9AA2AF" stroke-width="1.3"/>
+    <circle cx="272" cy="15" r="2.2" fill="#13161C" stroke="#9AA2AF" stroke-width="1.3"/>
+  </g>
+  <circle cx="505" cy="670" r="2" fill="#ECEEF2"/>
+
+  <!-- Bottom honesty label -->
+  <text x="1236" y="702" text-anchor="end" class="mono" font-size="10" fill="#68707D" letter-spacing="0.8">CONCEPTUAL INTERFACE MOCKUP  ·  NOT A LIVE SCREENSHOT</text>
+  <text x="44" y="702" class="mono" font-size="10" fill="#68707D" letter-spacing="0.8">MIRA-OS  —  THINK BEYOND ANDROID.</text>
+</svg>

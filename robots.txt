@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://miracle-gideon.github.io/mira-os-website/sitemap.xml

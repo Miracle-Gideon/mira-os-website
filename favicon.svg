@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Mira-OS geometric brand mark">
+  <title>Mira-OS Brand Mark</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111317"/>
+      <stop offset="100%" stop-color="#090A0C"/>
+    </linearGradient>
+    <linearGradient id="silverLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2F4F7"/>
+      <stop offset="55%" stop-color="#B9C0CA"/>
+      <stop offset="100%" stop-color="#767E8A"/>
+    </linearGradient>
+    <linearGradient id="silverMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9CA4B0"/>
+      <stop offset="100%" stop-color="#484F59"/>
+    </linearGradient>
+    <linearGradient id="slateDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3A4049"/>
+      <stop offset="100%" stop-color="#1C2026"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A515C"/>
+      <stop offset="100%" stop-color="#1D2026"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base square -->
+  <rect x="16" y="16" width="480" height="480" rx="88" fill="url(#bg)" stroke="url(#border)" stroke-width="2"/>
+
+  <!-- Subtle architectural crosshair ticks -->
+  <line x1="256" y1="54" x2="256" y2="70" stroke="#2D323B" stroke-width="1.5"/>
+  <line x1="256" y1="442" x2="256" y2="458" stroke="#2D323B" stroke-width="1.5"/>
+  <line x1="54" y1="256" x2="70" y2="256" stroke="#2D323B" stroke-width="1.5"/>
+  <line x1="442" y1="256" x2="458" y2="256" stroke="#2D323B" stroke-width="1.5"/>
+
+  <!-- Architectural folded M emblem -->
+  <g>
+    <!-- Back base slab hinting at layered platform -->
+    <polygon points="104,358 148,332 256,396 364,332 408,358 256,422" fill="#181B20" stroke="#313740" stroke-width="1.5"/>
+
+    <!-- Left pillar -->
+    <polygon points="108,340 108,144 156,118 156,314" fill="url(#silverMid)" stroke="#CFD5DE" stroke-opacity="0.25" stroke-width="1"/>
+
+    <!-- Right pillar -->
+    <polygon points="356,314 356,118 404,144 404,340" fill="url(#slateDark)" stroke="#9AA3B0" stroke-opacity="0.25" stroke-width="1"/>
+
+    <!-- Right inner fold -->
+    <polygon points="356,118 256,226 256,294 356,186" fill="url(#silverMid)" stroke="#D4D9E2" stroke-opacity="0.2" stroke-width="1"/>
+
+    <!-- Left inner primary fold -->
+    <polygon points="156,118 256,226 256,294 156,186" fill="url(#silverLight)"/>
+
+    <!-- Center bevel accent ridge -->
+    <line x1="256" y1="226" x2="256" y2="294" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.5"/>
+    <line x1="156" y1="118" x2="256" y2="226" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="1.5"/>
+  </g>
+</svg>

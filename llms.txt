@@ -1,0 +1,29 @@
+# Mira-OS
+
+> Mira-OS ("Think Beyond Android.") is an independent, Linux-inspired computing environment being developed for Android by Miracle Gideon.
+
+## Key Facts
+- Project name: Mira-OS (also searched as "Mira OS")
+- Developer / Creator: Miracle Gideon (independent student developer)
+- Status: Under active development (no public download or release yet)
+- Platform: Android (does not replace the Android kernel)
+- Linux userspace: PRoot (non-root userspace; Debian planned as primary target; optional environments such as Arch Linux or Kali Linux explored)
+- Source code: Private main repository; public website & documentation at https://github.com/Miracle-Gideon/mira-os-website
+
+## Official Pages
+- Home: https://miracle-gideon.github.io/mira-os-website/
+- Developer (Miracle Gideon): https://miracle-gideon.github.io/mira-os-website/developer/
+- Documentation: https://miracle-gideon.github.io/mira-os-website/docs/
+- Project Overview: https://miracle-gideon.github.io/mira-os-website/docs/overview/
+- Conceptual Architecture: https://miracle-gideon.github.io/mira-os-website/docs/architecture/
+- FAQ: https://miracle-gideon.github.io/mira-os-website/docs/faq/
+- Roadmap & Changelog: https://miracle-gideon.github.io/mira-os-website/roadmap/
+- Connect: https://miracle-gideon.github.io/mira-os-website/connect/
+
+## Official Developer Profiles (Miracle Gideon)
+- GitHub: https://github.com/Miracle-Gideon
+- TikTok: https://www.tiktok.com/@miracle.exe2
+- Instagram: https://www.instagram.com/miracle.exe2/
+- Reddit: https://www.reddit.com/user/miracle_exe2/
+- Discord username: miracle.exe2
+- Email: miracle.exe2@gmail.com
